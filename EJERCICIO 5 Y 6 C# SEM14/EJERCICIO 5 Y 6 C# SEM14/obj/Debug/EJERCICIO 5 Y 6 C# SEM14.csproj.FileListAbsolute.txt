@@ -1,0 +1,10 @@
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\bin\Debug\EJERCICIO 5 Y 6 C# SEM14.exe.config
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\bin\Debug\EJERCICIO 5 Y 6 C# SEM14.exe
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\bin\Debug\EJERCICIO 5 Y 6 C# SEM14.pdb
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\obj\Debug\EJERCICIO 5 Y 6 C# SEM14.csproj.AssemblyReference.cache
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\obj\Debug\EJERCICIO_5_Y_6_C__SEM14.Form1.resources
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\obj\Debug\EJERCICIO_5_Y_6_C__SEM14.Properties.Resources.resources
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\obj\Debug\EJERCICIO 5 Y 6 C# SEM14.csproj.GenerateResource.cache
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\obj\Debug\EJERCICIO 5 Y 6 C# SEM14.csproj.CoreCompileInputs.cache
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\obj\Debug\EJERCICIO 5 Y 6 C# SEM14.exe
+C:\Users\rtues\Documents\EJERCICIO 5 Y 6 C# SEM14\EJERCICIO 5 Y 6 C# SEM14\obj\Debug\EJERCICIO 5 Y 6 C# SEM14.pdb

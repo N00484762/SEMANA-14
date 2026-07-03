@@ -1,0 +1,7 @@
+C:\Users\rtues\Documents\EJERCICIO 2 C#\EJERCICIO 2 C#\bin\Debug\EJERCICIO 2 C#.exe.config
+C:\Users\rtues\Documents\EJERCICIO 2 C#\EJERCICIO 2 C#\bin\Debug\EJERCICIO 2 C#.exe
+C:\Users\rtues\Documents\EJERCICIO 2 C#\EJERCICIO 2 C#\bin\Debug\EJERCICIO 2 C#.pdb
+C:\Users\rtues\Documents\EJERCICIO 2 C#\EJERCICIO 2 C#\obj\Debug\EJERCICIO 2 C#.csproj.AssemblyReference.cache
+C:\Users\rtues\Documents\EJERCICIO 2 C#\EJERCICIO 2 C#\obj\Debug\EJERCICIO 2 C#.csproj.CoreCompileInputs.cache
+C:\Users\rtues\Documents\EJERCICIO 2 C#\EJERCICIO 2 C#\obj\Debug\EJERCICIO 2 C#.exe
+C:\Users\rtues\Documents\EJERCICIO 2 C#\EJERCICIO 2 C#\obj\Debug\EJERCICIO 2 C#.pdb
